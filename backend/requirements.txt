@@ -1,0 +1,12 @@
+# Unpinned packages ensure pip installs pre-built wheels cleanly on Windows Python 3.10-3.14
+# without requiring Microsoft Visual Studio C++ Build Tools.
+torch
+optuna
+mlflow
+fastapi
+uvicorn[standard]
+pydantic
+pandas
+numpy
+scikit-learn
+joblib

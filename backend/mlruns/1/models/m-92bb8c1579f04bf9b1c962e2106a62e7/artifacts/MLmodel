@@ -1,0 +1,34 @@
+artifact_path: /working_dir/c_7debe98ded5c28e3/artifacts/file_generation/ttl=63d/intermediate/student-performance-pytorch-mlflow/backend/mlruns/1/models/m-92bb8c1579f04bf9b1c962e2106a62e7/artifacts
+flavors:
+  python_function:
+    config:
+      device: null
+    data: data
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.pytorch
+    pickle_module_name: mlflow.pytorch.pickle_module
+    python_version: 3.11.2
+  pytorch:
+    code: null
+    model_data: data
+    pytorch_version: 2.16.0+cpu
+is_signature_from_type_hint: false
+mlflow_version: 3.19.0
+model_id: m-92bb8c1579f04bf9b1c962e2106a62e7
+model_size_bytes: 22265
+model_uuid: m-92bb8c1579f04bf9b1c962e2106a62e7
+prompts: null
+run_id: dfa43e2a313d4ee7bfa19910ff0e1e4c
+saved_input_example_info:
+  artifact_path: input_example.json
+  serving_input_path: serving_input_example.json
+  type: ndarray
+signature:
+  inputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1, 26]}}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float32", "shape": [-1,
+    1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-27 12:12:24.551887'
